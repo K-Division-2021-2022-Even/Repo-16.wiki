@@ -50,7 +50,7 @@ To design a punching machine which is user friendly ,easily portable and which f
 |--|--|
 |1|Punch the papers|
 |2|Alert the user after each punching|
-|3|The machine should be able to take and eject papers|
+|3|The machine should be able to feed and eject papers automatically|4|should be able to indicate the on/ off status of machine|5|should sense the paper|
 
 ###   Problem definition version 3:
 To design a punching machine which is user friendly ,easily portable and which facilitates hassle free and noiseless punching thereby reducing human efforts which shall be used  in offices.It should have dimensions not more than 50*50cm and weighs under 4kg .Maximum price should  not be more than Rs.4000.The machine should be able to sense ,feed, eject papers automatically and alert user after each punching.  
