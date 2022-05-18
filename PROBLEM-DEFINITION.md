@@ -1,5 +1,5 @@
 # Need Statement : Automatic stationary tools.
-## 1.1  Questions and answers
+## 3.1  Questions and answers
 
 |s.no|questions|answers|
 |---|---|---|
@@ -19,7 +19,7 @@
 |14|	what should be the maximum price of the machine?|	not more than 4000 Rs|
 |15|	should the machine be movable?|	may or may not be movable|
 
-## 1.2 Identifying the objectives
+## 3.2 Identifying the objectives
 |s.no|Objectives|
 |--|--|
 |1|The machine should be portable|
@@ -34,7 +34,7 @@
 ###  Problem definition version 1:
 To design a punching machine which is user friendly ,easily portable and which facilitates hassle free and noiseless punching thereby reducing human efforts which shall be used  in offices.
 
-## 1.3 Identifying constraints
+## 3.3 Identifying constraints
 |s.no|constraints|
 |--|--|
 |1|Dimensions not more than 50*50 cm|
@@ -45,12 +45,14 @@ To design a punching machine which is user friendly ,easily portable and which f
 ###  Problem definition version 2:
 To design a punching machine which is user friendly ,easily portable and which facilitates hassle free and noiseless punching thereby reducing human efforts which shall be used  in offices.It should have dimensions not more than 50*50cm and weighs under 4kg .Maximum price should  not be more than Rs.4000  
 
-##  1.4 Identifying functions
+##  3.4 Identifying functions
 |s.no|Functions|
 |--|--|
 |1|Punch the papers|
 |2|Alert the user after each punching|
-|3|The machine should be able to feed and eject papers automatically|4|should be able to indicate the on/ off status of machine|5|should sense the paper|
+|3|The machine should be able to feed and eject papers automatically|
+|4|should be able to indicate the on/ off status of machine|
+|5|should sense the paper|
 
 ###   Problem definition version 3:
 To design a punching machine which is user friendly ,easily portable and which facilitates hassle free and noiseless punching thereby reducing human efforts which shall be used  in offices.It should have dimensions not more than 50*50cm and weighs under 4kg .Maximum price should  not be more than Rs.4000.The machine should be able to sense ,feed, eject papers automatically and alert user after each punching.  
